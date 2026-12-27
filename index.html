@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TOKUR CHAT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>TOKUR CHAT</h1>
+    <p>Arkadaşlarınla sohbet et!</p>
+  </header>
+
+  <main>
+    <section id="login">
+      <h2>Giriş Yap</h2>
+      <input id="email" type="email" placeholder="E-posta">
+      <input id="password" type="password" placeholder="Şifre">
+      <input id="username" type="text" placeholder="Kullanıcı adı">
+
+      <button id="loginBtn">Giriş Yap</button>
+      <button id="registerBtn">Kayıt Ol</button>
+      <p id="status"></p>
+    </section>
+
+    <section id="chat" hidden>
+      <h2>Genel Sohbet</h2>
+      <div id="messages"></div>
+
+      <form id="sendForm">
+        <input id="message" placeholder="Mesajını yaz..." maxlength="1000">
+        <button type="submit">Gönder</button>
+      </form>
+
+      <button id="logoutBtn">Çıkış Yap</button>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
